@@ -1,0 +1,47 @@
+PS C:\backup\finance\accounting\NPO\RWA\JSH\mygate\jsh-water-billing>  python generate_readings.py misc/JS-17.xlsx readings/JS-June-2026-Water-Meter-Readings.xlsx
+Vendor bill      : misc/JS-17.xlsx
+Previous readings: readings/JS-June-2026-Water-Meter-Readings.xlsx
+
+Detected period  : July 2026
+Output file      : readings/JS-July-2026-Water-Meter-Readings.xlsx
+
+============================================================
+  STEP 1: Verify Previous Readings Match
+============================================================
+  Vendor units : 75
+  Prev units   : 75
+  Paired       : 75
+  Matched      : 75
+  Mismatches   : 0
+  Unpaired     : 0
+
+  >>> All previous readings match. Verification passed. <<<
+
+============================================================
+  STEP 2: Generate New Readings File
+============================================================
+  Units written : 75
+  Template      : readings/JS-June-2026-Water-Meter-Readings.xlsx
+  Written to    : readings/JS-July-2026-Water-Meter-Readings.xlsx
+
+  >>> New readings file generated successfully. <<<
+PS C:\backup\finance\accounting\NPO\RWA\JSH\mygate\jsh-water-billing> 
+PS C:\backup\finance\accounting\NPO\RWA\JSH\mygate\jsh-water-billing> 
+PS C:\backup\finance\accounting\NPO\RWA\JSH\mygate\jsh-water-billing> python generate_readings.py                                  
+                               
+Generate Readings File from Vendor Bill
+=======================================
+Verifies the vendor bill's "Previous Reading" against last month's
+internal readings file, then produces a new internal-format readings
+file from the vendor's "Present reading" column.
+
+Usage:
+    python generate_readings.py <vendor_billing.xlsx> <previous_readings.xlsx> [output.xlsx]
+
+If output.xlsx is omitted, it is auto-named from the vendor bill's title
+(e.g. "Water meter Bills For July 2026" -> readings/JS-July-2026-Water-Meter-Readings.xlsx).
+
+Example:
+    python generate_readings.py misc/JS-17.xlsx readings/JS-June-2026-Water-Meter-Readings.xlsx
+
+PS C:\backup\finance\accounting\NPO\RWA\JSH\mygate\jsh-water-billing> 
