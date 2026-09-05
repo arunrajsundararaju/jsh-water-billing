@@ -1,0 +1,128 @@
+Windows PowerShell
+Copyright (C) Microsoft Corporation. All rights reserved.
+
+PS C:\backup\finance\accounting\NPO\RWA\JSH\mygate\jsh-water-billing> git status
+On branch main
+Your branch is up to date with 'origin/main'.
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        misc/JS-18.xlsx
+        misc/JS-18_corrected.xlsx
+
+nothing added to commit but untracked files present (use "git add" to track)
+PS C:\backup\finance\accounting\NPO\RWA\JSH\mygate\jsh-water-billing>
+PS C:\backup\finance\accounting\NPO\RWA\JSH\mygate\jsh-water-billing>
+PS C:\backup\finance\accounting\NPO\RWA\JSH\mygate\jsh-water-billing> python generate_readings.py .\misc\JS-18_corrected.xlsx .\readings\JS-July-2026-Water-Meter-Readings.xlsx
+Vendor bill      : .\misc\JS-18_corrected.xlsx
+Previous readings: .\readings\JS-July-2026-Water-Meter-Readings.xlsx
+
+Detected period  : August 2026
+Output file      : readings/JS-August-2026-Water-Meter-Readings.xlsx
+
+============================================================
+  STEP 1: Verify Previous Readings Match
+============================================================
+  Vendor units : 75
+  Prev units   : 75
+  Paired       : 75
+  Matched      : 74
+  Mismatches   : 1
+  Unpaired     : 0
+
+  MISMATCHES (vendor Previous Reading != prev Current Reading):
+    B-303           vendor=  182310  prev=  101100  diff=+81210
+
+  VERIFICATION FAILED. Fix discrepancies before generating readings.
+PS C:\backup\finance\accounting\NPO\RWA\JSH\mygate\jsh-water-billing> python generate_readings.py .\misc\JS-18_corrected.xlsx .\readings\JS-July-2026-Water-Meter-Readings.xlsx
+Vendor bill      : .\misc\JS-18_corrected.xlsx
+Previous readings: .\readings\JS-July-2026-Water-Meter-Readings.xlsx
+
+Detected period  : August 2026
+Output file      : readings/JS-August-2026-Water-Meter-Readings.xlsx
+
+============================================================
+  STEP 1: Verify Previous Readings Match
+============================================================
+  Vendor units : 75
+  Prev units   : 75
+  Paired       : 75
+  Matched      : 75
+  Mismatches   : 0
+  Unpaired     : 0
+
+  >>> All previous readings match. Verification passed. <<<
+
+============================================================
+  STEP 2: Generate New Readings File
+============================================================
+  Units written : 75
+  Template      : .\readings\JS-July-2026-Water-Meter-Readings.xlsx
+  Written to    : readings/JS-August-2026-Water-Meter-Readings.xlsx
+
+  >>> New readings file generated successfully. <<<
+PS C:\backup\finance\accounting\NPO\RWA\JSH\mygate\jsh-water-billing> git status
+On branch main
+Your branch is up to date with 'origin/main'.
+
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+        modified:   readings/JS-July-2026-Water-Meter-Readings.xlsx
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        misc/JS-18.xlsx
+        misc/JS-18_corrected.xlsx
+        readings/JS-August-2026-Water-Meter-Readings.xlsx
+
+no changes added to commit (use "git add" and/or "git commit -a")
+PS C:\backup\finance\accounting\NPO\RWA\JSH\mygate\jsh-water-billing>
+PS C:\backup\finance\accounting\NPO\RWA\JSH\mygate\jsh-water-billing>
+PS C:\backup\finance\accounting\NPO\RWA\JSH\mygate\jsh-water-billing> git add .
+PS C:\backup\finance\accounting\NPO\RWA\JSH\mygate\jsh-water-billing> git log
+commit 794f06ad62be0a32005b83038a10d6ec1c80ce15 (HEAD -> main, origin/main)
+Author: Arun Raj Sundararaju <arunraj03@gmail.com>
+Date:   Mon Aug 3 13:02:01 2026 +0530
+
+    Gen and Upload July 2026 readings
+
+commit bb38b009ac99fa4458093c13244a918d6f552f8d (tag: 2026-07)
+Author: Arun Raj Sundararaju <arunraj03@gmail.com>
+Date:   Fri Jul 3 21:54:34 2026 +0530
+
+    Upload June 2026 readings
+
+commit 9841b095ed7ac44056ca6f348e4ce406885209c4 (tag: 2026-06)
+Author: Arun Raj Sundararaju <arunraj03@gmail.com>
+Date:   Wed Jun 3 21:36:47 2026 +0530
+
+    Upload May 2026 readings
+
+commit 1c2034bd2e611cdb0962cc1635ee5953f4d65321
+Author: Arun Raj Sundararaju <arunraj03@gmail.com>
+Date:   Sun May 17 02:25:36 2026 +0530
+
+    Upload corrected version
+
+commit 42edb55b230d2d0bfbac5459887311ecb4c7abd5 (tag: 2026-05)
+Author: Arun Raj Sundararaju <arunraj03@gmail.com>
+Date:   Wed May 6 23:19:02 2026 +0530
+
+    Push April readings
+
+commit a43ef04295a26c2da9bd46f9326c29a82a0b124b
+Author: Arun Raj Sundararaju <arunraj03@gmail.com>
+Date:   Sun Apr 12 10:59:08 2026 +0530
+
+    Fix to match mygate's CRLF expectation
+
+commit 70e9c9e73dc726ea156e7ad9386d5107a4087336 (tag: 2026-04, tag: 2026-03)
+Author: Arun Raj Sundararaju <arunraj03@gmail.com>
+PS C:\backup\finance\accounting\NPO\RWA\JSH\mygate\jsh-water-billing> git commit -m "Gen and Upload August 2026 readings"
+[main bac164d] Gen and Upload August 2026 readings
+ 4 files changed, 0 insertions(+), 0 deletions(-)
+ create mode 100644 misc/JS-18.xlsx
+ create mode 100644 misc/JS-18_corrected.xlsx
+ create mode 100644 readings/JS-August-2026-Water-Meter-Readings.xlsx
+PS C:\backup\finance\accounting\NPO\RWA\JSH\mygate\jsh-water-billing>
