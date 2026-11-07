@@ -1,0 +1,28 @@
+PS C:\backup\finance\accounting\NPO\RWA\JSH\mygate\jsh-water-billing> python generate_readings.py .\misc\JS-23_corrected.xlsx .\readings\JS-September-2026-Water-Meter-Readings_corrected_01.xlsx
+Vendor bill      : .\misc\JS-23_corrected.xlsx
+Previous readings: .\readings\JS-September-2026-Water-Meter-Readings_corrected_01.xlsx
+
+Detected period  : October 2026
+Output file      : readings/JS-October-2026-Water-Meter-Readings.xlsx
+
+============================================================
+  STEP 1: Verify Previous Readings Match
+============================================================
+  Vendor units : 75
+  Prev units   : 75
+  Paired       : 75
+  Matched      : 75
+  Mismatches   : 0
+  Unpaired     : 0
+
+  >>> All previous readings match. Verification passed. <<<
+
+============================================================
+  STEP 2: Generate New Readings File
+============================================================
+  Units written : 75
+  Template      : .\readings\JS-September-2026-Water-Meter-Readings_corrected_01.xlsx
+  Written to    : readings/JS-October-2026-Water-Meter-Readings.xlsx
+
+  >>> New readings file generated successfully. <<<
+PS C:\backup\finance\accounting\NPO\RWA\JSH\mygate\jsh-water-billing>
